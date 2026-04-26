@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<form>
+    <fields name="spaceagent" label="PLG_SYSTEM_SPACEAGENT_PROFILE_TAB_LABEL">
+        <fieldset name="spaceagent" label="PLG_SYSTEM_SPACEAGENT_PROFILE_TAB_LABEL">
+            <field
+                name="theme"
+                type="list"
+                label="PLG_SYSTEM_SPACEAGENT_FIELD_THEME_LABEL"
+                description="PLG_SYSTEM_SPACEAGENT_FIELD_THEME_DESC"
+                default=""
+            >
+                <option value="">JGLOBAL_USE_GLOBAL</option>
+                <option value="dark">PLG_SYSTEM_SPACEAGENT_THEME_DARK</option>
+                <option value="light">PLG_SYSTEM_SPACEAGENT_THEME_LIGHT</option>
+                <option value="canvas">PLG_SYSTEM_SPACEAGENT_THEME_CANVAS</option>
+            </field>
+
+            <field
+                name="notifications"
+                type="radio"
+                label="PLG_SYSTEM_SPACEAGENT_FIELD_NOTIFICATIONS_LABEL"
+                description="PLG_SYSTEM_SPACEAGENT_FIELD_NOTIFICATIONS_DESC"
+                default="1"
+                layout="joomla.form.field.radio.switcher"
+            >
+                <option value="0">JNO</option>
+                <option value="1">JYES</option>
+            </field>
+        </fieldset>
+    </fields>
+</form>

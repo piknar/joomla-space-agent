@@ -1,0 +1,7 @@
+*.zip
+*.log
+.DS_Store
+.joomla_sso_secret
+config_sso2.php
+fix_vps.sh
+space_diag.sh

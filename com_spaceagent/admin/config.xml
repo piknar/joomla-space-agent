@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<config>
+    <fieldset name="component" label="COM_SPACEAGENT_CONFIG_COMPONENT_LABEL" description="COM_SPACEAGENT_CONFIG_COMPONENT_DESC">
+        <field
+            name="server_url"
+            type="url"
+            label="COM_SPACEAGENT_CONFIG_SERVER_URL_LABEL"
+            description="COM_SPACEAGENT_CONFIG_SERVER_URL_DESC"
+            default="http://localhost:8082"
+            filter="url"
+            required="true"
+        />
+
+        <field
+            name="sso_secret"
+            type="password"
+            label="COM_SPACEAGENT_CONFIG_SSO_SECRET_LABEL"
+            description="COM_SPACEAGENT_CONFIG_SSO_SECRET_DESC"
+            default=""
+            filter="raw"
+        />
+
+        <field
+            name="default_theme"
+            type="list"
+            label="COM_SPACEAGENT_CONFIG_DEFAULT_THEME_LABEL"
+            description="COM_SPACEAGENT_CONFIG_DEFAULT_THEME_DESC"
+            default="dark"
+        >
+            <option value="dark">Dark</option>
+            <option value="light">Light</option>
+            <option value="canvas">Canvas</option>
+        </field>
+
+        <field
+            name="require_login"
+            type="radio"
+            label="COM_SPACEAGENT_CONFIG_REQUIRE_LOGIN_LABEL"
+            description="COM_SPACEAGENT_CONFIG_REQUIRE_LOGIN_DESC"
+            default="1"
+            layout="joomla.form.field.radio.switcher"
+        >
+            <option value="0">JNO</option>
+            <option value="1">JYES</option>
+        </field>
+
+        <field
+            name="auto_create"
+            type="radio"
+            label="COM_SPACEAGENT_CONFIG_AUTO_CREATE_LABEL"
+            description="COM_SPACEAGENT_CONFIG_AUTO_CREATE_DESC"
+            default="1"
+            layout="joomla.form.field.radio.switcher"
+        >
+            <option value="0">JNO</option>
+            <option value="1">JYES</option>
+        </field>
+
+        <field
+            name="api_key"
+            type="password"
+            label="COM_SPACEAGENT_CONFIG_API_KEY_LABEL"
+            description="COM_SPACEAGENT_CONFIG_API_KEY_DESC"
+            default=""
+        />
+
+        <field
+            name="embed_mode"
+            type="list"
+            label="COM_SPACEAGENT_CONFIG_EMBED_MODE_LABEL"
+            description="COM_SPACEAGENT_CONFIG_EMBED_MODE_DESC"
+            default="iframe"
+        >
+            <option value="iframe">Iframe</option>
+            <option value="direct">Direct</option>
+        </field>
+
+        <field
+            name="iframe_height"
+            type="text"
+            label="COM_SPACEAGENT_CONFIG_IFRAME_HEIGHT_LABEL"
+            description="COM_SPACEAGENT_CONFIG_IFRAME_HEIGHT_DESC"
+            default="100vh"
+        />
+    </fieldset>
+
+    <fieldset name="permissions" label="JCONFIG_PERMISSIONS_LABEL" description="JCONFIG_PERMISSIONS_DESC">
+        <field
+            name="rules"
+            type="rules"
+            label="JCONFIG_PERMISSIONS_LABEL"
+            filter="rules"
+            validate="rules"
+            component="com_spaceagent"
+            section="component"
+        />
+    </fieldset>
+</config>

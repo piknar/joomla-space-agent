@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<extension type="component" method="upgrade">
+    <name>COM_SPACEAGENT</name>
+    <author>Ymmude</author>
+    <authorEmail>admin@ymmude.com</authorEmail>
+    <authorUrl>https://ymmude.com</authorUrl>
+    <creationDate>2026-04-22</creationDate>
+    <copyright>(C) 2026 Ymmude (ymmude.com). All rights reserved.</copyright>
+    <license>GNU General Public License version 2 or later</license>
+    <version>1.0.0</version>
+    <description>COM_SPACEAGENT_XML_DESCRIPTION</description>
+    <namespace path="src">Joomla\Component\Spaceagent</namespace>
+
+    <install>
+        <sql>
+            <file driver="mysql" charset="utf8mb4">sql/install.mysql.utf8.sql</file>
+        </sql>
+    </install>
+    <uninstall>
+        <sql>
+            <file driver="mysql" charset="utf8mb4">sql/uninstall.mysql.utf8.sql</file>
+        </sql>
+    </uninstall>
+
+    <files folder="site">
+        <folder>src</folder>
+        <folder>tmpl</folder>
+        <file>spaceagent.php</file>
+    </files>
+
+    <administration>
+        <menu img="class:comments">COM_SPACEAGENT</menu>
+        <submenu>
+            <menu link="option=com_spaceagent&amp;view=dashboard">COM_SPACEAGENT_DASHBOARD</menu>
+            <menu link="option=com_config&amp;view=component&amp;component=com_spaceagent">COM_SPACEAGENT_CONFIG</menu>
+        </submenu>
+
+        <files folder="admin">
+            <folder>forms</folder>
+            <folder>services</folder>
+            <folder>sql</folder>
+            <folder>src</folder>
+            <folder>tmpl</folder>
+            <file>access.xml</file>
+            <file>config.xml</file>
+            <file>spaceagent.php</file>
+        </files>
+
+        <languages folder="admin/language">
+            <language tag="en-GB">en-GB/com_spaceagent.ini</language>
+            <language tag="en-GB">en-GB/com_spaceagent.sys.ini</language>
+        </languages>
+    </administration>
+
+    <languages folder="site/language">
+        <language tag="en-GB">en-GB/com_spaceagent.ini</language>
+    </languages>
+
+    <media destination="com_spaceagent" folder="media">
+        <folder>css</folder>
+    </media>
+</extension>

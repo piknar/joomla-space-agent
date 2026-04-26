@@ -1,0 +1,17 @@
+/**
+ * @package     Joomla.Plugin
+ * @subpackage  System.spaceagent
+ *
+ * @copyright   (C) 2026 Piknar. All rights reserved.
+ */
+
+.spaceagent-embed-container {
+    background: #050816;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.spaceagent-embed-container iframe {
+    display: block;
+    border: none;
+}

@@ -1,0 +1,25 @@
+/**
+ * @package     Joomla.Site
+ * @subpackage  com_spaceagent
+ *
+ * @copyright   (C) 2026 Piknar. All rights reserved.
+ */
+
+.com-spaceagent .space-wrapper {
+    width: 100%;
+    min-height: 100vh;
+}
+
+.com-spaceagent .spaceagent-embed-container {
+    width: 100%;
+    background: #050816;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.com-spaceagent .spaceagent-embed-container iframe {
+    display: block;
+    width: 100%;
+    height: 100%;
+    border: none;
+}

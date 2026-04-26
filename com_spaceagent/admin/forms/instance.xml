@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<form>
+    <fieldset name="details">
+        <field
+            name="id"
+            type="hidden"
+            default="0"
+        />
+
+        <field
+            name="name"
+            type="text"
+            label="COM_SPACEAGENT_FIELD_NAME_LABEL"
+            description="Instance display name"
+            required="true"
+            size="40"
+            maxlength="255"
+        />
+
+        <field
+            name="user_id"
+            type="user"
+            label="COM_SPACEAGENT_FIELD_USER_LABEL"
+            description="Joomla user for this instance"
+            required="true"
+        />
+
+        <field
+            name="state"
+            type="list"
+            label="COM_SPACEAGENT_FIELD_STATE_LABEL"
+            default="1"
+        >
+            <option value="1">JENABLED</option>
+            <option value="0">JDISABLED</option>
+        </field>
+
+        <field
+            name="server_url"
+            type="url"
+            label="COM_SPACEAGENT_FIELD_SERVER_URL_LABEL"
+            description="Leave blank to use global server URL"
+            required="false"
+        />
+
+        <field
+            name="space_path"
+            type="text"
+            label="COM_SPACEAGENT_FIELD_SPACE_PATH_LABEL"
+            description="Custom space path (optional)"
+            required="false"
+        />
+    </fieldset>
+</form>

@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="utf-8"?>
+<extension type="module" client="site" method="upgrade">
+    <name>mod_spaceagent</name>
+    <author>Ymmude</author>
+    <authorEmail>admin@ymmude.com</authorEmail>
+    <authorUrl>https://ymmude.com</authorUrl>
+    <creationDate>2026-04-22</creationDate>
+    <copyright>(C) 2026 Ymmude (ymmude.com). All rights reserved.</copyright>
+    <license>GNU General Public License version 2 or later</license>
+    <version>1.0.0</version>
+    <description>MOD_SPACEAGENT_XML_DESCRIPTION</description>
+    <namespace path="src">Joomla\Module\Spaceagent</namespace>
+
+    <files>
+        <filename module="mod_spaceagent">mod_spaceagent.php</filename>
+        <folder>services</folder>
+        <folder>src</folder>
+        <folder>tmpl</folder>
+    </files>
+
+    <languages folder="language">
+        <language tag="en-GB">en-GB/mod_spaceagent.ini</language>
+        <language tag="en-GB">en-GB/mod_spaceagent.sys.ini</language>
+    </languages>
+
+    <config>
+        <fields name="params">
+            <fieldset name="basic">
+                <field
+                    name="layout"
+                    type="modulelayout"
+                    label="JFIELD_ALT_LAYOUT_LABEL"
+                    description="JFIELD_ALT_MODULE_LAYOUT_DESC"
+                    class="form-select"
+                />
+
+                <field
+                    name="instance_id"
+                    type="number"
+                    label="MOD_SPACEAGENT_INSTANCE_ID_LABEL"
+                    description="MOD_SPACEAGENT_INSTANCE_ID_DESC"
+                    default="0"
+                    min="0"
+                />
+
+                <field
+                    name="width"
+                    type="text"
+                    label="MOD_SPACEAGENT_WIDTH_LABEL"
+                    description="MOD_SPACEAGENT_WIDTH_DESC"
+                    default="100%"
+                />
+
+                <field
+                    name="height"
+                    type="text"
+                    label="MOD_SPACEAGENT_HEIGHT_LABEL"
+                    description="MOD_SPACEAGENT_HEIGHT_DESC"
+                    default="400px"
+                />
+
+                <field
+                    name="theme"
+                    type="list"
+                    label="MOD_SPACEAGENT_THEME_LABEL"
+                    description="MOD_SPACEAGENT_THEME_DESC"
+                    default=""
+                >
+                    <option value="">MOD_SPACEAGENT_THEME_DEFAULT</option>
+                    <option value="dark">MOD_SPACEAGENT_THEME_DARK</option>
+                    <option value="light">MOD_SPACEAGENT_THEME_LIGHT</option>
+                    <option value="canvas">MOD_SPACEAGENT_THEME_CANVAS</option>
+                </field>
+
+                <field
+                    name="auto_create"
+                    type="radio"
+                    label="MOD_SPACEAGENT_AUTO_CREATE_LABEL"
+                    description="MOD_SPACEAGENT_AUTO_CREATE_DESC"
+                    default="1"
+                    layout="joomla.form.field.radio.switcher"
+                >
+                    <option value="0">JNO</option>
+                    <option value="1">JYES</option>
+                </field>
+            </fieldset>
+
+            <fieldset name="advanced">
+                <field
+                    name="moduleclass_sfx"
+                    type="textarea"
+                    label="COM_MODULES_FIELD_MODULECLASS_SFX_LABEL"
+                    description="COM_MODULES_FIELD_MODULECLASS_SFX_DESC"
+                    rows="3"
+                />
+
+                <field
+                    name="cache"
+                    type="list"
+                    label="COM_MODULES_FIELD_CACHING_LABEL"
+                    description="COM_MODULES_FIELD_CACHING_DESC"
+                    default="0"
+                >
+                    <option value="1">JGLOBAL_USE_GLOBAL</option>
+                    <option value="0">COM_MODULES_FIELD_VALUE_NOCACHING</option>
+                </field>
+            </fieldset>
+        </fields>
+    </config>
+</extension>

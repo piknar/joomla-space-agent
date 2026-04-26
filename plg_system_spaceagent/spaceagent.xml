@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<extension type="plugin" group="system" method="upgrade">
+    <name>PLG_SYSTEM_SPACEAGENT</name>
+    <author>Ymmude</author>
+    <authorEmail>admin@ymmude.com</authorEmail>
+    <authorUrl>https://ymmude.com</authorUrl>
+    <creationDate>2026-04-22</creationDate>
+    <copyright>(C) 2026 Ymmude (ymmude.com). All rights reserved.</copyright>
+    <license>GNU General Public License version 2 or later</license>
+    <version>1.0.0</version>
+    <description>PLG_SYSTEM_SPACEAGENT_XML_DESCRIPTION</description>
+    <namespace path="src">Joomla\Plugin\System\Spaceagent</namespace>
+
+    <files>
+        <filename plugin="spaceagent">spaceagent.php</filename>
+        <folder>services</folder>
+        <folder>src</folder>
+    </files>
+
+    <media destination="plg_system_spaceagent" folder="media">
+        <folder>css</folder>
+    </media>
+
+    <config>
+        <fields name="params">
+            <fieldset name="basic">
+                <field
+                    name="inject_assets"
+                    type="radio"
+                    label="PLG_SYSTEM_SPACEAGENT_INJECT_ASSETS_LABEL"
+                    description="PLG_SYSTEM_SPACEAGENT_INJECT_ASSETS_DESC"
+                    default="1"
+                    layout="joomla.form.field.radio.switcher"
+                >
+                    <option value="0">JNO</option>
+                    <option value="1">JYES</option>
+                </field>
+
+                <field
+                    name="auto_create_instance"
+                    type="radio"
+                    label="PLG_SYSTEM_SPACEAGENT_AUTO_CREATE_LABEL"
+                    description="PLG_SYSTEM_SPACEAGENT_AUTO_CREATE_DESC"
+                    default="1"
+                    layout="joomla.form.field.radio.switcher"
+                >
+                    <option value="0">JNO</option>
+                    <option value="1">JYES</option>
+                </field>
+
+                <field
+                    name="cleanup_on_delete"
+                    type="radio"
+                    label="PLG_SYSTEM_SPACEAGENT_CLEANUP_LABEL"
+                    description="PLG_SYSTEM_SPACEAGENT_CLEANUP_DESC"
+                    default="1"
+                    layout="joomla.form.field.radio.switcher"
+                >
+                    <option value="0">JNO</option>
+                    <option value="1">JYES</option>
+                </field>
+
+                <field
+                    name="profile_tab"
+                    type="radio"
+                    label="PLG_SYSTEM_SPACEAGENT_PROFILE_TAB_LABEL"
+                    description="PLG_SYSTEM_SPACEAGENT_PROFILE_TAB_DESC"
+                    default="1"
+                    layout="joomla.form.field.radio.switcher"
+                >
+                    <option value="0">JNO</option>
+                    <option value="1">JYES</option>
+                </field>
+            </fieldset>
+        </fields>
+    </config>
+</extension>
