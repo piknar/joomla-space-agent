@@ -7,7 +7,7 @@
     <creationDate>2026-04-22</creationDate>
     <copyright>(C) 2026 Ymmude (ymmude.com). All rights reserved.</copyright>
     <license>GNU General Public License version 2 or later</license>
-    <version>1.0.0</version>
+    <version>1.1.0</version>
     <description>PLG_SYSTEM_SPACEAGENT_XML_DESCRIPTION</description>
     <namespace path="src">Joomla\Plugin\System\Spaceagent</namespace>
 
